@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MAHI DECOR — Redirecting</title>
+    <script>
+      (function () {
+        var path = window.location.pathname;
+        var base = path.split('/').slice(0, 2).join('/') + '/';
+        window.location.replace(window.location.origin + (path.indexOf('/', 1) !== -1 ? base : '/'));
+      })();
+    </script>
+  </head>
+  <body style="background-color: #F9F7F3; color: #1C1B19; font-family: Georgia, serif; margin: 0; display: flex; min-height: 100vh; align-items: center; justify-content: center;">
+    <p style="font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase;">
+      Returning to MAHI DECOR Atelier&hellip;
+    </p>
+  </body>
+</html>

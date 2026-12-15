@@ -22,8 +22,29 @@
       rel="stylesheet"
     />
   </head>
-  <body class="bg-[#F9F7F3] text-[#1C1B19] antialiased selection:bg-[#C5A059]/25 selection:text-[#1C1B19]">
+  <body
+    class="bg-[#F9F7F3] text-[#1C1B19] antialiased selection:bg-[#C5A059]/25 selection:text-[#1C1B19]"
+    style="background-color: #F9F7F3; color: #1C1B19;"
+  >
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <script>
+      window.addEventListener('DOMContentLoaded', function () {
+        setTimeout(function () {
+          var root = document.getElementById('root');
+          if (root && root.childElementCount === 0) {
+            root.innerHTML =
+              '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:32px;background:#161513;color:#F9F7F3;font-family:Georgia,serif;text-align:center;">' +
+              '<div style="max-width:540px;border:1px solid rgba(197,160,89,0.35);border-radius:16px;padding:40px 32px;background:#1D1B18;">' +
+              '<p style="margin:0 0 12px;font-family:sans-serif;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:#C5A059;">MAHI DECOR · Deployment Notice</p>' +
+              '<h1 style="margin:0 0 16px;font-size:32px;font-weight:400;">Build Required for Static Hosting</h1>' +
+              '<p style="margin:0;font-family:sans-serif;font-size:14px;line-height:1.65;color:rgba(249,247,243,0.78);">' +
+              'This site is currently being served from raw unbuilt source files instead of the compiled <code>dist/</code> bundle. ' +
+              'In your GitHub repository, open <strong>Settings &rarr; Pages &rarr; Source</strong> and select <strong>GitHub Actions</strong> to run the included deployment workflow.' +
+              '</p></div></div>';
+          }
+        }, 3500);
+      });
+    </script>
   </body>
 </html>
