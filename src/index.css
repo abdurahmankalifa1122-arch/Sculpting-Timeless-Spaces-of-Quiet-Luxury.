@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-alabaster: #F9F7F3;
+    --surface-travertine: #EFECE6;
+    --bg-obsidian: #161513;
+    --text-charcoal: #1C1B19;
+    --text-stone: #6E6A63;
+    --accent-champagne: #C5A059;
+    --accent-champagne-hover: #B08B43;
+    --hairline-border: rgba(28, 27, 25, 0.12);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #F9F7F3;
+    color: #1C1B19;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+.font-display {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-sans-ui {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom architectural range slider for Investment Estimator */
+input[type="range"].mahi-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 2px;
+  background: rgba(28, 27, 25, 0.18);
+  outline: none;
+  border-radius: 999px;
+}
+
+input[type="range"].mahi-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #C5A059;
+  border: 2px solid #F9F7F3;
+  box-shadow: 0 2px 8px rgba(22, 21, 19, 0.25);
+  cursor: pointer;
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), background-color 180ms ease;
+}
+
+input[type="range"].mahi-range::-webkit-slider-thumb:hover {
+  background: #B08B43;
+  transform: scale(1.1);
+}
+
+input[type="range"].mahi-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #C5A059;
+  border: 2px solid #F9F7F3;
+  box-shadow: 0 2px 8px rgba(22, 21, 19, 0.25);
+  cursor: pointer;
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), background-color 180ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

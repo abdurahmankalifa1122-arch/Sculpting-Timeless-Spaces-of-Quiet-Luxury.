@@ -1,0 +1,8 @@
+{
+  "name": "MAHI DECOR",
+  "description": "Ultra-luxury bespoke interior architecture, spatial curation, and custom furnishings atelier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
